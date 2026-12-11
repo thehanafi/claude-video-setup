@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(hyperframes *)",
+      "Bash(npx hyperframes *)",
+      "Bash(npx remotion *)",
+      "Bash(./check.sh)"
+    ]
+  }
+}
