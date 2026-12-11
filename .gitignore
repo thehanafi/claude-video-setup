@@ -1,0 +1,11 @@
+# Students' own files stay out of git, so "git pull" updates never clash with them.
+inbox/*
+projects/*
+output/*
+!inbox/.gitkeep
+!projects/.gitkeep
+!output/.gitkeep
+.DS_Store
+Thumbs.db
+node_modules/
+.claude/settings.local.json
